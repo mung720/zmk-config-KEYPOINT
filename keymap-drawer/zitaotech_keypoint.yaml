@@ -25,7 +25,7 @@ layers:
   - J
   - K
   - L
-  - ;
+  - {t: RET, h: '&mkp SEMI'}
   - ''''
   - LSHFT
   - Z
@@ -44,16 +44,16 @@ layers:
   - /
   - RSHFT
   - LCTRL
-  - LGUI
+  - CAPS
   - LALT
   - MUTE
-  - RAISE
+  - LCMD
   - {t: SPACE, h: RAISE}
   - LOWER
   - LOWER
   - {t: SPACE, h: RAISE}
   - RAISE
-  - MUTE
+  - '&mkp MB4'
   - '-'
   - '='
   - '`'
@@ -67,8 +67,8 @@ layers:
   - ^
   - '&'
   - '*'
-  - (
-  - )
+  - KP LPAR
+  - KP RPAR
   - DEL
   - LCTRL
   - KP 1
@@ -101,14 +101,14 @@ layers:
   - NUBS
   - RSHFT
   - LCTRL
-  - LGUI
+  - CAPS
   - '&bootloader'
   - BT CLR
-  - {t: ▽, type: trans}
+  - LCMD
   - SPACE
   - {t: LOWER, type: held}
   - LOWER
-  - SPACE
+  - {t: SPACE, h: RAISE}
   - {t: MOUSE, h: toggle}
   - OUT TOG
   - '&bootloader'
@@ -126,11 +126,11 @@ layers:
   - F8
   - F9
   - F10
-  - ''
+  - \
   - LCTRL
   - LEFT
   - DOWN
-  - RIGHT
+  - DOWN
   - ''
   - ''
   - ''
@@ -158,11 +158,11 @@ layers:
   - ''
   - ''
   - LCTRL
-  - LGUI
+  - CAPS
   - ''
-  - ''
+  - MUTE
+  - LCMD
   - {t: RAISE, type: held}
-  - ''
   - ''
   - ''
   - ''
@@ -196,8 +196,8 @@ layers:
   - {t: J, h: '&mkp MB1'}
   - K
   - L
-  - ;
-  - ENTER
+  - {t: RET, h: '&mkp SEMI'}
+  - ''''
   - LSHFT
   - Z
   - X
@@ -215,10 +215,10 @@ layers:
   - /
   - RSHFT
   - LCTRL
-  - LGUI
+  - CAPS
   - LALT
-  - ''
-  - RAISE
+  - '&mkp MCLK'
+  - LCMD
   - {t: SPACE, h: RAISE}
   - '&mkp MB1'
   - '&mkp MB1'
