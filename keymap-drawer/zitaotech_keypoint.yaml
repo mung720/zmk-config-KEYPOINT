@@ -120,7 +120,7 @@ layers:
   - PAGE UP
   - UP
   - PAGE DOWN
-  - LEFT CONTROL(UP)
+  - Ctl+UP
   - F6
   - F7
   - F8
@@ -132,7 +132,7 @@ layers:
   - LEFT
   - DOWN
   - RIGHT
-  - LEFT GUI(TAB)
+  - Gui+TAB
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - F11
