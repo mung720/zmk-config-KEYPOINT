@@ -114,8 +114,8 @@
         raise_layer {
             display-name = "RAISE";
             bindings = <
-&kp ESC      &kp HOME   &kp PAGE_UP  &kp UP      &kp PAGE_DOWN  &kp LEFT_CONTROL(UP)       &kp F6          &kp F7            &kp F8          &kp F9        &kp F10       &kp BSLH     
-&kp LCTRL    &kp END    &kp LEFT     &kp DOWN    &kp RIGHT      &kp LEFT_GUI(TAB)       &trans           &trans             &kp F11         &kp F12       &trans         &trans        &trans           &trans      
+&kp ESC      &kp HOME   &kp PAGE_UP  &kp UP      &kp PAGE_DOWN  &kp LC(UP)       &kp F6          &kp F7            &kp F8          &kp F9        &kp F10       &kp BSLH     
+&kp LCTRL    &kp END    &kp LEFT     &kp DOWN    &kp RIGHT      &kp LG(TAB)       &trans           &trans             &kp F11         &kp F12       &trans         &trans        &trans           &trans      
 &kp LSHFT    &trans     &trans      &trans       &trans        &trans   &trans           &trans             &trans           &trans         &trans         &trans        &trans           &trans      &trans     &trans      
 &kp LCTRL    &kp CAPS   &kp LALT     &kp K_MUTE  &kp LCMD       &trans    &trans           &trans             &trans           &mo 4         &trans         &trans        &trans           &trans     
 >;
